@@ -63,6 +63,6 @@ test("ventana deslizante y dos punteros", () => {
   assert.equal(ventanas.mejorSemana(dias, 31), null);
   assert.equal(ventanas.parMasCercano(catalogo, 40000), null);
   assert.equal(ventanas.parMasCercano(catalogo, 100000).reduce((s, p) => s + p.precio, 0), 97000);
-  assert.equal(ventanas.parMasCercano(catalogo, 140000).reduce((s, p) => s + p.precio, 0), 138000);
+  assert.equal(ventanas.parMasCercano(catalogo, 140000).reduce((s, p) => s + p.precio, 0), 140000);
   assert.ok(ventanas.parMasCercano(catalogo, 100000).reduce((s, p) => s + p.precio, 0) <= 100000);
 });
